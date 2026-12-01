@@ -12,6 +12,7 @@ prog-cpp/*
 !fliperama-c/*.csv
 !fliperama-c/*.md
 
+fliperama-cpp/*
 !fliperama-cpp/*.cpp
 !fliperama-cpp/*.csv
 !fliperama-cpp/*.md
