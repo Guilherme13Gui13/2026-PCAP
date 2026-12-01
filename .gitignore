@@ -8,3 +8,10 @@ prog-cpp/*
 *.class
 !fliperama-java/*.csv
 !fliperama-java/*.java
+
+!fliperama-c/*.csv
+!fliperama-c/*.md
+
+!fliperama-cpp/*.cpp
+!fliperama-cpp/*.csv
+!fliperama-cpp/*.md

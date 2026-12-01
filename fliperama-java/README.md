@@ -1,7 +1,7 @@
 # Fliperama em Java (MeuApp v5.0)
 
 ## O que e
-[duas linhas suas: o que o programa faz e de onde ele veio]
+E um fliperama
 
 ## Como compilar e rodar
 javac Fliperama.java
