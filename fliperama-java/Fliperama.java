@@ -58,7 +58,7 @@ public class Fliperama {
 
     static String lerTexto(String mensagem) {
         System.out.print(mensagem + ": ");
-        return teclado.nextLine(); // a linha inteira, sem o Enter
+        return teclado.nextLine().trim(); // a linha inteira, sem o Enter
     }
 
     static int buscar(ArrayList<Jogador> jogadores, String procurado) {
@@ -109,6 +109,16 @@ public class Fliperama {
 
         titulo("NOVO JOGADOR");
         novo.apelido = lerTexto("Apelido");
+
+        if (novo.apelido.isEmpty()) {
+        System.out.println("O apelido nao pode ficar em branco!");
+        return;
+    }
+
+        if (buscar(jogadores, novo.apelido) != -1) {
+            System.out.println("Esse apelido ja esta cadastrado!");
+            return;
+    }
         novo.partidas = 0;
         jogadores.add(novo); // a ficha inteira entra na lista 
         System.out.println("Jogador " + novo.apelido + " cadastrado.");
